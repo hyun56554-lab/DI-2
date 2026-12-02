@@ -1,0 +1,112 @@
+{
+  "eda_period": "2015-07-01 ~ 2016-08-31",
+  "test_rows_excluded": 60486,
+  "eda_rows": 58717,
+  "model_pop_rows": 50683,
+  "cancel_rate_model_pop": {
+    "전체": 0.2554,
+    "City Hotel": 0.2757,
+    "Resort Hotel": 0.2228
+  },
+  "leadtime_baseline_train": {
+    "전체 (두 호텔 합)": {
+      "ROC-AUC": 0.627,
+      "PR-AUC": 0.346,
+      "상위 20% 정밀도(%)": 34.54
+    },
+    "City (도시형)": {
+      "ROC-AUC": 0.614,
+      "PR-AUC": 0.375,
+      "상위 20% 정밀도(%)": 37.55
+    },
+    "Resort (리조트형)": {
+      "ROC-AUC": 0.65,
+      "PR-AUC": 0.305,
+      "상위 20% 정밀도(%)": 29.297
+    }
+  },
+  "cramers_v_top": {
+    "market_segment (시장 세그먼트)": {
+      "City V": 0.159,
+      "Resort V": 0.213
+    },
+    "distribution_channel (유통 채널)": {
+      "City V": 0.095,
+      "Resort V": 0.136
+    },
+    "is_agent (여행사 ID 기록)": {
+      "City V": 0.087,
+      "Resort V": 0.134
+    },
+    "season (계절)": {
+      "City V": 0.109,
+      "Resort V": 0.106
+    },
+    "is_company (회사 ID 기록)": {
+      "City V": 0.067,
+      "Resort V": 0.091
+    },
+    "arrival_weekday (도착 요일)": {
+      "City V": 0.062,
+      "Resort V": 0.074
+    }
+  },
+  "yoy_psi_watch": [
+    "market_segment (시장 세그먼트)",
+    "previous_cancellations (과거 취소 횟수)",
+    "customer_type (고객 유형)",
+    "lead_time (리드타임)",
+    "meal (식사 조건)",
+    "total_guests (총 투숙객)",
+    "reserved_room_type (예약 객실 유형)"
+  ],
+  "lost_revenue_12m_meur": {
+    "전체 (두 호텔 합)": 4.35,
+    "City (도시형)": 2.53,
+    "Resort (리조트형)": 1.82
+  },
+  "rare_categories": [
+    {
+      "호텔": "City (도시형)",
+      "변수 (한글명)": "market_segment (시장 세그먼트)",
+      "범주": "Aviation",
+      "학습 기간 건수": 67
+    },
+    {
+      "호텔": "City (도시형)",
+      "변수 (한글명)": "reserved_room_type (예약 객실 유형)",
+      "범주": "C",
+      "학습 기간 건수": 7
+    },
+    {
+      "호텔": "City (도시형)",
+      "변수 (한글명)": "meal (식사 조건)",
+      "범주": "FB",
+      "학습 기간 건수": 40
+    },
+    {
+      "호텔": "City (도시형)",
+      "변수 (한글명)": "distribution_channel (유통 채널)",
+      "범주": "GDS",
+      "학습 기간 건수": 40
+    },
+    {
+      "호텔": "Resort (리조트형)",
+      "변수 (한글명)": "market_segment (시장 세그먼트)",
+      "범주": "Complementary",
+      "학습 기간 건수": 83
+    },
+    {
+      "호텔": "Resort (리조트형)",
+      "변수 (한글명)": "reserved_room_type (예약 객실 유형)",
+      "범주": "L",
+      "학습 기간 건수": 6
+    },
+    {
+      "호텔": "Resort (리조트형)",
+      "변수 (한글명)": "reserved_room_type (예약 객실 유형)",
+      "범주": "B",
+      "학습 기간 건수": 1
+    }
+  ]
+}

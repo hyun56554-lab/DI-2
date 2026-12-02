@@ -1,0 +1,67 @@
+{
+  "TARGET": "is_canceled",
+  "MODEL_FEATURES": [
+    "lead_time",
+    "arrival_date_month",
+    "arrival_date_week_number",
+    "arrival_date_day_of_month",
+    "arrival_weekday",
+    "is_weekend_arrival",
+    "season",
+    "stays_in_weekend_nights",
+    "stays_in_week_nights",
+    "total_nights",
+    "adults",
+    "children",
+    "babies",
+    "total_guests",
+    "has_kids",
+    "is_big_party",
+    "meal",
+    "market_segment",
+    "reserved_room_type",
+    "deposit_type",
+    "customer_type",
+    "is_repeated_guest",
+    "previous_cancellations",
+    "previous_bookings_not_canceled",
+    "is_agent",
+    "is_company"
+  ],
+  "LEAK_COLS": [
+    "reservation_status",
+    "reservation_status_date",
+    "assigned_room_type",
+    "booking_changes",
+    "country",
+    "required_car_parking_spaces",
+    "total_of_special_requests",
+    "days_in_waiting_list",
+    "adr",
+    "cancel_days_before",
+    "cancel_type",
+    "is_noshow",
+    "is_free_rate",
+    "revenue_est",
+    "dup_group_id",
+    "is_dup"
+  ],
+  "COMPARE_COLS": [
+    "total_of_special_requests",
+    "days_in_waiting_list"
+  ],
+  "SPLIT_COLS": [
+    "hotel",
+    "split"
+  ],
+  "HOTELS": [
+    "City Hotel",
+    "Resort Hotel"
+  ],
+  "SPLIT_RULE": {
+    "cutoff": "2016-09-01",
+    "train": "2015-07-01 ~ 2016-08-31",
+    "test": "2016-09-01 ~ 2017-08-31"
+  },
+  "MODEL_FILTER": "is_nonrefund == 0"
+}
